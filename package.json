@@ -1,0 +1,52 @@
+{
+  "name": "korean-tax-cert",
+  "version": "1.0.0",
+  "description": "본인 승인 후 납세·납부 이력을 조회하는 Node.js 라이브러리 | Look up Korean tax payment history after phone approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "tax-payment",
+    "tax-history",
+    "tax-certificate",
+    "income",
+    "납세증명",
+    "납부이력조회",
+    "세금납부내역",
+    "납세이력",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_tax_payment_history?utm_source=npm&utm_medium=lib&utm_campaign=korean-tax-cert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-tax-cert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-tax-cert/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
