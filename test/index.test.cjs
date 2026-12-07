@@ -33,7 +33,7 @@ test("requestTaxPaymentHistory 은(는) 인증 헤더와 경로로 호출한다"
 test("getTaxPaymentHistory 은(는) 인증 헤더와 경로로 호출한다", async function () {
 	const s = await serve(function (req, res) { ok(res); });
 	try {
-		const result = await lib.getTaxPaymentHistory({"transactionId":"sample-transactionId","job_id":"JOB1"}, { apiKey: "KEY", baseUrl: s.base });
+		const result = await lib.getTaxPaymentHistory({"transactionId":"sample-transactionId"}, { apiKey: "KEY", baseUrl: s.base });
 		assert.strictEqual(result.api.success, true);
 		assert.strictEqual(s.seen[0].method, "POST");
 		assert.strictEqual(s.seen[0].url, "/rest/get_tax_payment_history");
